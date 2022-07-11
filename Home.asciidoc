@@ -31,3 +31,8 @@ Welcome to the products-backend wiki!
   ? Choose a schema template: One-to-many relationship (e.g., “Blogs” with “Posts” and “Comments”)  
 
 . schema.graphql を修正する  
+
+. amplify push を行い、AWSに反映させる   
+
+  products-backend> amplify push
+ 
